@@ -1,0 +1,1 @@
+[{"id": "S3-boutique", "proj": "816257685787", "pool": "github-actions-pool", "prov": "github-provider", "sas": ["github-action-runner@online-boutique-ci.iam.gserviceaccount.com"], "idt_sas": ["github-action-runner@online-boutique-ci.iam.gserviceaccount.com"], "hp": false, "vertex_proj": "online-boutique-ci"}]
